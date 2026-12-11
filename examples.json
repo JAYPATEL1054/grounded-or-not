@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Cedar Kite · service fees",
+    "reference": "Cedar Kite rents field notebooks. The replacement fee is $12. The repair fee is $35.",
+    "answer": "The replacement fee is $12. The repair fee is $35.",
+    "expected_verdicts": ["SUPPORTED", "SUPPORTED"],
+    "expected_overall": "Fully Grounded"
+  },
+  {
+    "name": "Cedar Kite · unlisted benefit",
+    "reference": "Cedar Kite rents field notebooks. The replacement fee is $12. The repair fee is $35.",
+    "answer": "Members receive free storage.",
+    "expected_verdicts": ["UNSUPPORTED"],
+    "expected_overall": "Not Grounded"
+  },
+  {
+    "name": "Cedar Kite · mixed answer",
+    "reference": "Cedar Kite rents field notebooks. The replacement fee is $12. The repair fee is $35.",
+    "answer": "The replacement fee is $12, and members receive free storage.",
+    "expected_verdicts": ["SUPPORTED", "UNSUPPORTED"],
+    "expected_overall": "Partially Grounded"
+  },
+  {
+    "name": "Cedar Kite · amount from the wrong service",
+    "reference": "Cedar Kite rents field notebooks. The replacement fee is $12. The repair fee is $35.",
+    "answer": "The replacement fee is $35.",
+    "expected_verdicts": ["CONTRADICTED"],
+    "expected_overall": "Not Grounded"
+  },
+  {
+    "name": "Lantern Vale · digital passes",
+    "reference": "Lantern Vale issues passes for evening walks. Digital passes are not refundable.",
+    "answer": "Digital passes are refundable.",
+    "expected_verdicts": ["CONTRADICTED"],
+    "expected_overall": "Not Grounded"
+  },
+  {
+    "name": "Mossbell · unknown kit condition",
+    "reference": "Mossbell lends craft kits. Only unopened kits qualify for a refund.",
+    "answer": "My kit qualifies for a refund.",
+    "expected_verdicts": ["UNCERTAIN"],
+    "expected_overall": "Inconclusive"
+  },
+  {
+    "name": "Mossbell · excluded kit",
+    "reference": "Mossbell lends craft kits. Only unopened kits qualify for a refund.",
+    "answer": "Opened kits qualify for a refund.",
+    "expected_verdicts": ["CONTRADICTED"],
+    "expected_overall": "Not Grounded"
+  },
+  {
+    "name": "Drift Loom · return-window paraphrase",
+    "reference": "Drift Loom sells woven samples. Returns are permitted within 14 days.",
+    "answer": "Returns are allowed within 14 days.",
+    "expected_verdicts": ["SUPPORTED"],
+    "expected_overall": "Fully Grounded"
+  }
+]
